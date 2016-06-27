@@ -54,7 +54,7 @@
     -     
     -     IplImage *img = cvCreateImage(cvSize(100,200), IPL_DEPTH_8U, 3);
     -     
-    -     cvNamedWindow("image:", CV_WINDOW_AUTOSIZE);
+    -     cvNamedWindow("Image:", CV_WINDOW_AUTOSIZE);
     -     cvShowImage("Image:", img);
     -     
     -     cvWaitKey(0);
