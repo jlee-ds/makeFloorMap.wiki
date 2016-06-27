@@ -35,7 +35,9 @@
     - Select 'Create a new project'.
     - Select 'OS X' > 'Application' > 'Command Line Tool'.
     - Submit the name of project and so on.
+    - Select 'C++' as programming language.
     - Click the project (1 target, OS X SDK 10.10) of left side menu bar.
+    - Click 'All' button in menu bar.
     - 'Build Settings' > 'Search Paths' > 'Header Search Paths', add '/opt/local/include'.
     - 'Build Settings' > 'Search Paths' > 'Library Search Paths', add '/opt/local/lib'.
     - 'Build Settings' > 'Deployment' > 'OS X Deployment Target', change it to 'compiler default'.
